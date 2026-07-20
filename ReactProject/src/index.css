@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+/* ===== VINOVAULT BRAND COLORS ===== */
+:root {
+  --brand-navy: #1E3A5F;
+  --brand-gold: #C89B3C;
+  --brand-burgundy: #7B1E3A;
+  --brand-cream: #FAF9F6;
+  --brand-charcoal: #2D2D2D;
+  --brand-border: #E7E2D9;
+}
+
+body {
+  font-family: Inter, system-ui, sans-serif;
+  background-color: var(--brand-cream);
+  color: var(--brand-charcoal);
+}
